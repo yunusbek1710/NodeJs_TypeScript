@@ -54,4 +54,4 @@ Thumbs.db
 .nuxt
 
 # Prisma
-/prisma/migrations/*/migration.sql
+/prisma/migrations*
